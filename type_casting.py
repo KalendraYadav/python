@@ -1,0 +1,9 @@
+a=8
+print(type(a))
+t=str(a)
+print(t)
+print(type(t))
+hii="65"
+print(type(hii))
+s=int(hii)
+print(type(s))

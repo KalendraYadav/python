@@ -1,0 +1,13 @@
+hold ctrl+ mouse wheel-- zoom in the vs code
+ctrl+enter-- run the python code
+python hello.py-- terminal command to run the code
+
+
+if your file is inside { python>>chapter1>>hello.py} then-- terminal me [ cd chapter1] to move the code to the chapter1 from python. then type { python hello.py}
+
+
+opem powershell{win+r>> cmd,enter}-- python,enter== can use terminal as calculator
+
+
+.venv\Scripts\Activate  -- to run the code in .venv in vs code
+

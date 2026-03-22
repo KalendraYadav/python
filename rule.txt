@@ -1,0 +1,7 @@
+python filename.py --- cmd to  run the python code
+Sortcut to run the python file-- ctrl+entre
+command pallate open karna-- ctrl+shift+p or simply go to seting in the left down
+
+
+.venv create karna--  command pallet> python:virtual environment> select venv
+workspace create karna--file>open workspace from file
